@@ -1,0 +1,27 @@
+# Gradle и Kotlin
+.gradle/
+.kotlin/
+build/
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Локальные настройки компьютера
+local.properties
+
+# Готовые сборки: они лежат в Releases
+*.apk
+*.aab
+
+# Ключи подписи
+*.jks
+*.keystore
+keystore.properties
+
+# Системные файлы
+.DS_Store
+Thumbs.db
